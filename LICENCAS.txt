@@ -1,0 +1,12 @@
+O JustiPac usa estes componentes, cada um com a sua licença:
+
+Qt 6 e PySide6 (LGPL 3)          https://www.qt.io  https://doc.qt.io/qtforpython
+UnRAR (freeware)                 Alexander Roshal, https://www.rarlab.com, ver unrar/license.txt
+rarfile (ISC)                    https://github.com/markokr/rarfile
+pyzipper (MIT)                   https://github.com/danifus/pyzipper
+PyCryptodome (BSD e domínio público)  https://www.pycryptodome.org
+cryptography (Apache 2.0 ou BSD) https://cryptography.io
+Python (PSF)                     https://www.python.org
+
+As bibliotecas Qt ficam em arquivos separados na pasta do programa e podem ser trocadas por outra versão compatível.
+RAR é formato proprietário. O JustiPac só cria RAR quando o WinRAR da própria pessoa está instalado.
